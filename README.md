@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud](<https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/>) — NASA · 2026-11-29
-- [APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph](<https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/>) — NASA · 2026-11-28
-- [Artemis III Astronaut Andre Douglas Visits VAB](<https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/>) — NASA · 2026-11-27
-- [Ozone hole one of the largest in decades](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades>) — ESA · 2026-11-26
-- [Watch live: Gaia releases its largest-ever goldmine of cosmic data](<https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data>) — ESA · 2026-11-26
-- [Hera reveals stadium-sized asteroid crater from spacecraft impact](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact>) — ESA · 2026-11-25
+- [Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science](<https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/>) — NASA · 2026-12-03
+- [Curiosity Blog, Sols 5077-5083: Investigating the Layers](<https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/>) — NASA · 2026-12-03
+- [APOD: 2026 December 3 – The Dragon’s Egg](<https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/>) — NASA · 2026-12-03
+- [Swarm unveils the impacts of different geomagnetic storms](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms>) — ESA · 2026-12-02
+- [Gaia unveils two-billion-star map of our galaxy and beyond](<https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond>) — ESA · 2026-12-02
+- [Hera Assemble\! 10 ways we made ESA's asteroid mission](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission>) — ESA · 2026-12-01
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
