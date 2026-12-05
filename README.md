@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
+- [APOD: 2026 December 5 – MESSENGER’s First Day](<https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/>) — NASA · 2026-12-05
+- [Sols 5091-5096: The Little Camera That Could](<https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/>) — NASA · 2026-12-05
 - [Artemis III Crew Inspects Orion](<https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/>) — NASA · 2026-12-04
-- [NASA, Italy to Provide Update on Moon Base Plans](<https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/>) — NASA · 2026-12-04
-- [NASA Volunteers Tracked Artemis II, Could Help Future Missions](<https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/>) — NASA · 2026-12-04
+- [BepiColombo orbiters to separate on 9–10 December](<https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december>) — ESA · 2026-12-04
 - [Hera’s asteroid shows its crater face](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2>) — ESA · 2026-12-03
 - [Swarm unveils the impacts of different geomagnetic storms](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms>) — ESA · 2026-12-02
-- [Gaia unveils two-billion-star map of our galaxy and beyond](<https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond>) — ESA · 2026-12-02
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
