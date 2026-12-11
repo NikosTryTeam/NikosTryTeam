@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [APOD: 2026 December 5 – MESSENGER’s First Day](<https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/>) — NASA · 2026-12-05
-- [Sols 5091-5096: The Little Camera That Could](<https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/>) — NASA · 2026-12-05
-- [Artemis III Crew Inspects Orion](<https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/>) — NASA · 2026-12-04
-- [BepiColombo orbiters to separate on 9–10 December](<https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december>) — ESA · 2026-12-04
-- [Hera’s asteroid shows its crater face](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2>) — ESA · 2026-12-03
-- [Swarm unveils the impacts of different geomagnetic storms](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms>) — ESA · 2026-12-02
+- [More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers](<https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/>) — NASA · 2026-12-10
+- [NASA’s Space Station Research Advances Future Moon, Mars Infrastructure](<https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/>) — NASA · 2026-12-10
+- [Replica Spacesuit at Embassy of Italy](<https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/>) — NASA · 2026-12-10
+- [Arrival: BepiColombo becomes first two-spacecraft mission at Mercury](<https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury>) — ESA · 2026-12-10
+- [Deep space first: Hera asteroid mission learns to fly itself](<https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself>) — ESA · 2026-12-09
+- [First images from Roman space telescope unveiled](<https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled>) — ESA · 2026-12-08
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
