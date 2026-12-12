@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers](<https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/>) — NASA · 2026-12-10
-- [NASA’s Space Station Research Advances Future Moon, Mars Infrastructure](<https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/>) — NASA · 2026-12-10
-- [Replica Spacesuit at Embassy of Italy](<https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/>) — NASA · 2026-12-10
+- [Historical Wind Tunnel Gallery](<https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/>) — NASA · 2026-12-11
+- [Basic Object Motion](<https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/>) — NASA · 2026-12-11
+- [Motion of Free Falling Object](<https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/>) — NASA · 2026-12-11
+- [Hera’s asteroids glimpsed in alignment](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment>) — ESA · 2026-12-11
 - [Arrival: BepiColombo becomes first two-spacecraft mission at Mercury](<https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury>) — ESA · 2026-12-10
 - [Deep space first: Hera asteroid mission learns to fly itself](<https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself>) — ESA · 2026-12-09
-- [First images from Roman space telescope unveiled](<https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled>) — ESA · 2026-12-08
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
