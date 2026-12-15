@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year](<https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/>) — NASA · 2026-12-13
-- [APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes](<https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/>) — NASA · 2026-12-13
-- [APOD: 2026 December 12 – Phaethon’s Brood](<https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/>) — NASA · 2026-12-12
+- [APOD: 2026 December 15 – Filaments on the Rotating Sun](<https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/>) — NASA · 2026-12-15
+- [Many Shades of Lake Magadi](<https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/>) — NASA · 2026-12-15
+- [NASA Invites Media to Boeing’s Starliner Launch](<https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/>) — NASA · 2026-12-14
+- [Dimorphos asteroid casts shade on its Didymos parent](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent>) — ESA · 2026-12-14
+- [Watch live: MetOp-SG-B1 launch on Ariane 6](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6>) — ESA · 2026-12-14
 - [Hera’s asteroids glimpsed in alignment](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment>) — ESA · 2026-12-11
-- [Arrival: BepiColombo becomes first two-spacecraft mission at Mercury](<https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury>) — ESA · 2026-12-10
-- [Deep space first: Hera asteroid mission learns to fly itself](<https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself>) — ESA · 2026-12-09
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
