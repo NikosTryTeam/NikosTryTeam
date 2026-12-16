@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [APOD: 2026 December 15 – Filaments on the Rotating Sun](<https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/>) — NASA · 2026-12-15
-- [Many Shades of Lake Magadi](<https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/>) — NASA · 2026-12-15
-- [NASA Invites Media to Boeing’s Starliner Launch](<https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/>) — NASA · 2026-12-14
+- [Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors](<https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/>) — NASA · 2026-12-16
+- [NASA Sets Coverage for Crew-13 Dragon Space Station Relocation](<https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/>) — NASA · 2026-12-15
+- [Great Egret at NASA Kennedy](<https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/>) — NASA · 2026-12-15
+- [ESA Member States make historic decision for Europe’s future in space exploration](<https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration>) — ESA · 2026-12-15
 - [Dimorphos asteroid casts shade on its Didymos parent](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent>) — ESA · 2026-12-14
 - [Watch live: MetOp-SG-B1 launch on Ariane 6](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6>) — ESA · 2026-12-14
-- [Hera’s asteroids glimpsed in alignment](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment>) — ESA · 2026-12-11
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
