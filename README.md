@@ -27,9 +27,9 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors](<https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/>) — NASA · 2026-12-16
-- [NASA Sets Coverage for Crew-13 Dragon Space Station Relocation](<https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/>) — NASA · 2026-12-15
-- [Great Egret at NASA Kennedy](<https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/>) — NASA · 2026-12-15
+- [OSIRIS-APEX Sees Earth from a Distance](<https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/>) — NASA · 2026-12-16
+- [Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt](<https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/>) — NASA · 2026-12-16
+- [Contractor to Civil Servant: NASA Welcomes Micah Jones](<https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/>) — NASA · 2026-12-16
 - [ESA Member States make historic decision for Europe’s future in space exploration](<https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration>) — ESA · 2026-12-15
 - [Dimorphos asteroid casts shade on its Didymos parent](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent>) — ESA · 2026-12-14
 - [Watch live: MetOp-SG-B1 launch on Ariane 6](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6>) — ESA · 2026-12-14
