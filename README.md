@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [OSIRIS-APEX Sees Earth from a Distance](<https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/>) — NASA · 2026-12-16
-- [Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt](<https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/>) — NASA · 2026-12-16
-- [Contractor to Civil Servant: NASA Welcomes Micah Jones](<https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/>) — NASA · 2026-12-16
+- [NASA Announces New Awards for 11 Innovative Aerospace Concepts](<https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/>) — NASA · 2026-12-18
+- [Venus Atmosphere and Cloud Particle Sample Return for Astrobiology](<https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/>) — NASA · 2026-12-18
+- [The Ribbon: Structure Free Sail for Solar Polar Observation](<https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/>) — NASA · 2026-12-18
+- [Key outcomes of the 353rd ESA Council meeting](<https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting>) — ESA · 2026-12-17
+- [Hera closes in on worldlet in motion](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion>) — ESA · 2026-12-17
 - [ESA Member States make historic decision for Europe’s future in space exploration](<https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration>) — ESA · 2026-12-15
-- [Dimorphos asteroid casts shade on its Didymos parent](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent>) — ESA · 2026-12-14
-- [Watch live: MetOp-SG-B1 launch on Ariane 6](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6>) — ESA · 2026-12-14
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
