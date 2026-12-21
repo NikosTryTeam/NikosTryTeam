@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [NASA Announces New Awards for 11 Innovative Aerospace Concepts](<https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/>) — NASA · 2026-12-18
-- [Venus Atmosphere and Cloud Particle Sample Return for Astrobiology](<https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/>) — NASA · 2026-12-18
-- [The Ribbon: Structure Free Sail for Solar Polar Observation](<https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/>) — NASA · 2026-12-18
-- [Key outcomes of the 353rd ESA Council meeting](<https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting>) — ESA · 2026-12-17
-- [Hera closes in on worldlet in motion](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion>) — ESA · 2026-12-17
-- [ESA Member States make historic decision for Europe’s future in space exploration](<https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration>) — ESA · 2026-12-15
+- [NASA Odyssey’s Final Images of Mars Show Cratered Landscape](<https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/>) — NASA · 2026-12-21
+- [New brain for Galileo](<https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo>) — ESA · 2026-12-21
+- [NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior](<https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/>) — NASA · 2026-12-21
+- [Hera asteroid mission versus boulders: what next?](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next>) — ESA · 2026-12-21
+- [APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy](<https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/>) — NASA · 2026-12-21
+- [Watch live: MetOp-SG-B1 launch on Ariane 6](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6>) — ESA · 2026-12-20
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
