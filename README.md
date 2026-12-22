@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [NASA Odyssey’s Final Images of Mars Show Cratered Landscape](<https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/>) — NASA · 2026-12-21
-- [New brain for Galileo](<https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo>) — ESA · 2026-12-21
-- [NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior](<https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/>) — NASA · 2026-12-21
-- [Hera asteroid mission versus boulders: what next?](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next>) — ESA · 2026-12-21
-- [APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy](<https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/>) — NASA · 2026-12-21
-- [Watch live: MetOp-SG-B1 launch on Ariane 6](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6>) — ESA · 2026-12-20
+- [Space Out in the Large Magellanic Cloud](<https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/>) — NASA · 2026-12-22
+- [Extended Hera mission will go to unknown asteroid](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid>) — ESA · 2026-12-22
+- [Artemis solar wing controller tested in Europe](<https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe>) — ESA · 2026-12-22
+- [APOD: 2026 December 22 – Stars Dance and Sing with Gaia](<https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/>) — NASA · 2026-12-22
+- [Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’](<https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/>) — NASA · 2026-12-21
+- [Watch live: MetOp-SG-B1 launch on Ariane 6](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6>) — ESA · 2026-12-21
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
