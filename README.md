@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [Space Out in the Large Magellanic Cloud](<https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/>) — NASA · 2026-12-22
+- [NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere](<https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/>) — NASA · 2026-12-24
+- [APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays](<https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/>) — NASA · 2026-12-24
+- [Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars](<https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/>) — NASA · 2026-12-23
+- [Hera’s asteroids spotlit in sunlight](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight>) — ESA · 2026-12-23
 - [Extended Hera mission will go to unknown asteroid](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid>) — ESA · 2026-12-22
 - [Artemis solar wing controller tested in Europe](<https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe>) — ESA · 2026-12-22
-- [APOD: 2026 December 22 – Stars Dance and Sing with Gaia](<https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/>) — NASA · 2026-12-22
-- [Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’](<https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/>) — NASA · 2026-12-21
-- [Watch live: MetOp-SG-B1 launch on Ariane 6](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6>) — ESA · 2026-12-21
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
