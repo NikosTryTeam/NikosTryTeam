@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel](<https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/>) — NASA · 2026-12-25
-- [NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere](<https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/>) — NASA · 2026-12-24
-- [APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays](<https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/>) — NASA · 2026-12-24
+- [Dramatic, Colorful Scene in Orion A](<https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/>) — NASA · 2026-12-29
+- [APOD: 2026 December 29 – The Rings and Moons of Uranus](<https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/>) — NASA · 2026-12-29
+- [Counting Down to 2027: Three](<https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/>) — NASA · 2026-12-29
+- [Six radar satellites join Italy’s IRIDE](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride>) — ESA · 2026-12-28
 - [Hera’s asteroids spotlit in sunlight](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight>) — ESA · 2026-12-23
 - [Extended Hera mission will go to unknown asteroid](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid>) — ESA · 2026-12-22
-- [Artemis solar wing controller tested in Europe](<https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe>) — ESA · 2026-12-22
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
