@@ -27,12 +27,12 @@ Most of my projects live in private repositories. This profile is a small window
 <sub>Automatically collected headlines from NASA and ESA, refreshed a few times a week.</sub>
 
 <!-- SPACE-FEED:START -->
-- [Dramatic, Colorful Scene in Orion A](<https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/>) — NASA · 2026-12-29
-- [APOD: 2026 December 29 – The Rings and Moons of Uranus](<https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/>) — NASA · 2026-12-29
-- [Counting Down to 2027: Three](<https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/>) — NASA · 2026-12-29
+- [APOD – 2027 January 1: An Atlas of the Southern Summer Sky](<https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/>) — NASA · 2027-01-01
+- [2027 and Still Counting](<https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/>) — NASA · 2027-01-01
+- [NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act](<https://www.nasa.gov/news-release/nasa/>) — NASA · 2027-01-01
+- [Hera’s underlit view of rocky asteroids](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids>) — ESA · 2026-12-31
 - [Six radar satellites join Italy’s IRIDE](<https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride>) — ESA · 2026-12-28
 - [Hera’s asteroids spotlit in sunlight](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight>) — ESA · 2026-12-23
-- [Extended Hera mission will go to unknown asteroid](<https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid>) — ESA · 2026-12-22
 <!-- SPACE-FEED:END -->
 
 ### GitHub activity
